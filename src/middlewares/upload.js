@@ -1,5 +1,5 @@
 const multer = require('multer');
-const upload = require('../services/multer.config');
+const upload = require('../config/multer.config');
 
 const handleImageUpload = (req, res, next) => {
   const uploadArray = upload.array('images');

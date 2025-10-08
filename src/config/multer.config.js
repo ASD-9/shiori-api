@@ -10,7 +10,7 @@ const storage = multer.diskStorage({
   },
   filename: (req, file, cb) => {
     let fileName = Date.now();
-    if (req.body.type == "manga") {
+    if (req.body.type == "mangas") {
       fileName = req.body.title.replace(/\s+/g, '-').toLowerCase();
     }
     const fileExtension = path.extname(file.originalname);
