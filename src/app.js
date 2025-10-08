@@ -1,6 +1,8 @@
 const express = require("express");
 const cors = require("cors");
 
+const mangasRouter = require("./routers/mangas.router");
+
 const app = express();
 
 // Disabling the “X-Powered-By” header for security reasons
@@ -15,6 +17,6 @@ app.use(express.urlencoded({ extended: true }));
 app.use("/images", express.static("public/images"));
 
 // Routes
-
+app.use("/mangas", mangasRouter);
 
 module.exports = app;
